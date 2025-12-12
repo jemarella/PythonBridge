@@ -1,0 +1,38 @@
+2025-12-12 11:02:22.649 -06:00 [INF] (.) Starting VoIPTools Bridge
+2025-12-12 11:02:22.709 -06:00 [INF] (VoIPToolsBridge.BridgeService.) Starting VoIPTools Bridge Service...
+2025-12-12 11:02:22.712 -06:00 [INF] (VoIPToolsBridge.BridgeService.) Waiting for Python client to connect...
+2025-12-12 11:02:32.070 -06:00 [INF] (VoIPToolsBridge.BridgeService.) Python client connected!
+2025-12-12 11:02:32.072 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Initializing Event Processor...
+2025-12-12 11:02:32.074 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Initializing RelayServices Client...
+2025-12-12 11:02:32.545 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Relay authentication successful
+2025-12-12 11:02:32.547 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Response: OK
+2025-12-12 11:02:32.549 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribing to events: ConnectionInsert, ConnectionUpdate, ConnectionDelete, Recording, Voicemail, PresenceUpdate
+2025-12-12 11:02:33.120 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to ConnectionInsert events
+2025-12-12 11:02:33.594 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to ConnectionUpdate events
+2025-12-12 11:02:34.080 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to ConnectionDelete events
+2025-12-12 11:02:34.538 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to Recording events
+2025-12-12 11:02:35.048 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to Voicemail events
+2025-12-12 11:02:35.529 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to PresenceUpdate events
+2025-12-12 11:02:35.534 -06:00 [INF] (VoIPToolsBridge.BridgeService.) Bridge service initialized and ready to process events
+2025-12-12 11:05:50.502 -06:00 [INF] (VoIPToolsBridge.BridgeService.) Stopping VoIPTools Bridge Service...
+2025-12-12 11:06:06.538 -06:00 [INF] (.) Starting VoIPTools Bridge
+2025-12-12 11:06:06.592 -06:00 [INF] (VoIPToolsBridge.BridgeService.) Starting VoIPTools Bridge Service...
+2025-12-12 11:06:06.595 -06:00 [INF] (VoIPToolsBridge.BridgeService.) Waiting for Python client to connect...
+2025-12-12 11:06:27.496 -06:00 [INF] (VoIPToolsBridge.BridgeService.) Python client connected!
+2025-12-12 11:06:27.500 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Initializing Event Processor...
+2025-12-12 11:06:27.506 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Initializing RelayServices Client...
+2025-12-12 11:06:28.006 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Relay authentication successful
+2025-12-12 11:06:28.009 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Response: OK
+2025-12-12 11:06:28.013 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribing to events: ConnectionInsert, ConnectionUpdate, ConnectionDelete, Recording, Voicemail, PresenceUpdate, QueueLoginStatusUpdate, TcxInsert, TcxUpdate, TcxDelete
+2025-12-12 11:06:28.566 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to ConnectionInsert events
+2025-12-12 11:06:29.051 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to ConnectionUpdate events
+2025-12-12 11:06:29.584 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to ConnectionDelete events
+2025-12-12 11:06:30.074 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to Recording events
+2025-12-12 11:06:30.537 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to Voicemail events
+2025-12-12 11:06:31.011 -06:00 [INF] (VoIPToolsBridge.EventProcessor.) Subscribed to PresenceUpdate events
+2025-12-12 11:06:31.032 -06:00 [WRN] (VoIPToolsBridge.EventProcessor.) Unknown event type: QueueLoginStatusUpdate
+2025-12-12 11:06:31.036 -06:00 [WRN] (VoIPToolsBridge.EventProcessor.) Unknown event type: TcxInsert
+2025-12-12 11:06:31.036 -06:00 [WRN] (VoIPToolsBridge.EventProcessor.) Unknown event type: TcxUpdate
+2025-12-12 11:06:31.037 -06:00 [WRN] (VoIPToolsBridge.EventProcessor.) Unknown event type: TcxDelete
+2025-12-12 11:06:31.037 -06:00 [INF] (VoIPToolsBridge.BridgeService.) Bridge service initialized and ready to process events
+2025-12-12 11:09:17.612 -06:00 [INF] (VoIPToolsBridge.BridgeService.) Stopping VoIPTools Bridge Service...
